@@ -1,1 +1,1 @@
-This is course planning
+This is course planning. Testing the PR.
